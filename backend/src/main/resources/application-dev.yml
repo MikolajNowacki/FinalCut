@@ -1,0 +1,8 @@
+spring:
+  flyway:
+    clean-disabled: true
+
+logging:
+  level:
+    pl.finalcut: DEBUG
+    org.flywaydb: INFO
